@@ -82,7 +82,7 @@ class {{ component }} extends core_courseformat\base {
      *
      * @return stdClass
      */
-    public function supports_ajax(): bool {
+    public function supports_ajax(): stdClass {
 
         $ajaxsupport = new stdClass();
         $ajaxsupport->capable = true;
